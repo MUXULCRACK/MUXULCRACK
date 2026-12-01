@@ -23,7 +23,7 @@
 - [Proyecto-Mapa-Red](https://github.com/MUXULCRACK/Proyecto-Mapa-Red) — Herramienta en desarrollo para documentar y ubicar puntos de red, facilitando la identificación de fallas. | A tool in development to document and locate network points, helping identify faults.
 - [TelecomX_Parte2](https://github.com/MUXULCRACK/TelecomX_Parte2) — Proyecto de análisis de datos de TelecomX. | TelecomX data analysis project.
 - [Curso-Web](https://github.com/MUXULCRACK/Curso-Web) — Prácticas de desarrollo web con TypeScript. | Web development practice with TypeScript.
-- - [Juego_Secreto_Alura](https://github.com/MUXULCRACK/Juego_Secreto_Alura) ([Demo en vivo](https://muxulcrack.github.io/Juego_Secreto_Alura/)) — Implementación de un juego interactivo con JavaScript. | An interactive game implemented with JavaScript.
+- [Juego_Secreto_Alura](https://github.com/MUXULCRACK/Juego_Secreto_Alura) ([Demo en vivo](https://muxulcrack.github.io/Juego_Secreto_Alura/)) — Implementación de un juego interactivo con JavaScript. | An interactive game implemented with JavaScript.
 - [Sistema_de_Turnos](https://muxulcrack.github.io/sistema-turnos/) — Desarrollo de un sistema interactivo de gestión y asignación de turnos. | Interactive turn management system development.
 
 ## Estadísticas de GitHub | GitHub stats
