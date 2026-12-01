@@ -29,16 +29,10 @@
 ## Estadísticas de GitHub | GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MUXULCRACK&show_icons=true&hide_border=true" alt="Estadísticas de GitHub de MUXULCRACK" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUXULCRACK&layout=compact&hide_border=true" alt="Lenguajes más usados por MUXULCRACK" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MUXULCRACK&theme=github_dark" alt="Detalles del perfil de MUXULCRACK" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MUXULCRACK&theme=github_dark" alt="Lenguajes más usados por MUXULCRACK" />
 </p>
 
-## Estadísticas de GitHub | GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MUXULCRACK&show_icons=true&hide_border=true" alt="Estadísticas de GitHub de MUXULCRACK" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MUXULCRACK&layout=compact&hide_border=true" alt="Lenguajes más usados por MUXULCRACK" />
-</p>
 
 ## Contacto | Contact
 
